@@ -1,0 +1,14 @@
+{
+  "item.rpgmod.rpg": "RPG-7 Rocket Launcher",
+  "item.rpgmod.rocket": "PG-7 Rocket",
+  "entity.rpgmod.rocket": "Rocket",
+  "key.rpgmod.reload": "Reload RPG",
+  "key.categories.rpgmod": "RPG Mod",
+  "hud.rpgmod.name": "RPG-7",
+  "hud.rpgmod.ammo": "Rockets: %s / %s",
+  "hud.rpgmod.reloading": "RELOADING",
+  "hud.rpgmod.empty": "PRESS R",
+  "subtitles.rpgmod.rpg_launch": "Rocket launched",
+  "subtitles.rpgmod.rpg_reload": "RPG reloads",
+  "subtitles.rpgmod.rpg_empty": "Click"
+}

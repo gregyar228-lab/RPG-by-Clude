@@ -1,0 +1,20 @@
+{
+  "rpg_launch": {
+    "subtitle": "subtitles.rpgmod.rpg_launch",
+    "sounds": [
+      "rpgmod:rpg_launch"
+    ]
+  },
+  "rpg_reload": {
+    "subtitle": "subtitles.rpgmod.rpg_reload",
+    "sounds": [
+      "rpgmod:rpg_reload"
+    ]
+  },
+  "rpg_empty": {
+    "subtitle": "subtitles.rpgmod.rpg_empty",
+    "sounds": [
+      "rpgmod:rpg_empty"
+    ]
+  }
+}

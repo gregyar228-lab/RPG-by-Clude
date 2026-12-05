@@ -1,0 +1,14 @@
+{
+  "item.rpgmod.rpg": "РПГ-7",
+  "item.rpgmod.rocket": "Ракета ПГ-7",
+  "entity.rpgmod.rocket": "Ракета",
+  "key.rpgmod.reload": "Перезарядка РПГ",
+  "key.categories.rpgmod": "РПГ мод",
+  "hud.rpgmod.name": "РПГ-7",
+  "hud.rpgmod.ammo": "Ракеты: %s / %s",
+  "hud.rpgmod.reloading": "ПЕРЕЗАРЯДКА",
+  "hud.rpgmod.empty": "НАЖМИ R",
+  "subtitles.rpgmod.rpg_launch": "Пуск ракеты",
+  "subtitles.rpgmod.rpg_reload": "Перезарядка РПГ",
+  "subtitles.rpgmod.rpg_empty": "Щелчок"
+}
